@@ -494,5 +494,8 @@ img {
         font-size: 32px;
         color: var(--accent-blue);
     }
+    .no-gap {
+        margin-top: 8px;
+    }
 
 }
