@@ -418,21 +418,29 @@ img {
     }
 
     
-    /* Catalog Cards */
+
+    /* Catalog Sections */
     
     .catalog-section {
-        margin: 20px 0;
+        margin: 28px 0;
+        padding: 22px;
+    
+        background: var(--bg-panel);
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
+    
+        box-shadow: 0 0 14px rgba(66, 165, 255, 0.10);
     }
+    
+    /* Catalog Grid */
     
     .catalog-grid {
         display: grid;
-        grid-template-columns: repeat(
-            auto-fit,
-            minmax(240px, 300px)
-        );
-        gap: 20px;
-        margin-top: 24px;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 300px));
+        gap: 18px;
     }
+    
+    /* Catalog Card */
     
     .catalog-card {
         display: flex;
@@ -441,20 +449,19 @@ img {
     
         padding: 22px;
     
-        background: var(--bg-panel);
+        background: var(--bg-panel-light);
         border: 1px solid var(--border-color);
-        border-radius: 10px;
+        border-radius: 8px;
     
         color: var(--text-main);
         text-decoration: none;
-    
         transition: 0.2s ease;
     }
     
     .catalog-card:hover {
-        background: var(--bg-panel-light);
+        background: #1a3049;
         border-color: var(--accent-blue);
-        box-shadow: 0 0 16px var(--accent-glow);
+        box-shadow: 0 0 14px var(--accent-glow);
         transform: translateY(-3px);
     
         color: var(--text-main);
@@ -484,6 +491,5 @@ img {
         font-weight: 700;
     }
 
-    
 
 }
